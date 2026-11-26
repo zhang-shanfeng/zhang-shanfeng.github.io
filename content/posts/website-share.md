@@ -30,3 +30,7 @@ https://www.pexels.com/zh-cn/
 Penpot 是面向大规模开发数字产品团队的开源设计平台，能够在设计、代码与人工智能工作流程之间实现更深度的协作。
 
 https://design.penpot.app
+
+## 喜欢的个人网站
+
+1. 杨希杰的个人网站 [https://yang-xijie.github.io](https://yang-xijie.github.io/ "杨希杰的个人网站")
