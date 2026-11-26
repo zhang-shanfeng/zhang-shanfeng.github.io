@@ -1,10 +1,10 @@
 ---
-title: '分享以下我常用的工具网站、图片网站、学习网站等'
+title: '分享我常用的各类网站'
 date: '2026-11-08'
 draft: false
 
 categories: ['notes']
-tags: ['pexels', '网站分享']
+tags: ['pexels', '网站分享', '英语学习']
 
 cover: "/images/posts/pexels-magda-ehlers-pexels-1279813.jpg"
 
@@ -12,7 +12,8 @@ cover: "/images/posts/pexels-magda-ehlers-pexels-1279813.jpg"
 showtoc: true
 comments: true
 
-keywords: ['pexels', '网站分享']
+keywords: ['pexels', '网站分享', '英语学习']
+weight: 1
 ---
 
 分享以下我常用的工具网站、图片网站、学习网站等。
@@ -34,3 +35,9 @@ https://design.penpot.app
 ## 喜欢的个人网站
 
 1. 杨希杰的个人网站 [https://yang-xijie.github.io](https://yang-xijie.github.io/ "杨希杰的个人网站")
+
+## 英语学习类网站
+
+- [英语音标输入器](https://gltjk.com/program/ipainput/)：支持点击或输入 IPA 音标并自动发音，方便练习拼读音标和复制符号
+- [BBC 音标教程](https://www.bbc.co.uk/learningenglish/chinese/pronunciation)
+- [探索英语发音](https://dictionary.cambridge.org/us/pronunciation/) 剑桥词典的英语发音页面，提供数千个单词的英式和美式发音，包含真人朗读音频、音标转写和发音视频，可点击图标听发音并学习单词在句子中的读法。
