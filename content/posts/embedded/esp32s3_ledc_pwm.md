@@ -7,7 +7,7 @@ lastmod: '2026-12-04T14:14:35+08:00'
 categories: ['electronics']
 tags: ["ESP32", "PWM"]
 
-cover: "/images/posts/ledc_pwm_lvgl.jpg"
+cover: "/images/posts/esp32s3_ledc_pwm.jpg"
 
 showtoc: true
 comments: true
@@ -15,11 +15,11 @@ comments: true
 keywords: ["ESP32", "PWM"]
 ---
 
-分享一个经过自己测试的 ESP32S3 的 LEDC PWM 实验代码。
+分享一个经过自己测试的 `ESP32S3` 的 `LEDC PWM` 实验代码。
 
 <!--more-->
 
-下面是自己写的初始化配置以及封装好的占空比设置函数：
+下面是自己写的 `LEDC` 初始化配置以及封装好的占空比设置函数：
 
 ```c
 // file: ledc_pwm.c
@@ -63,6 +63,11 @@ void ledc_pwm_set_duty(uint32_t duty)
     ledc_set_duty(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_0, duty);
     ledc_update_duty(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_0);
 }
+
+void ledc_pwm_stop(void)
+{
+    ledc_stop(LEDC_LOW_SPEED_MODE, LEDC_CHANNEL_0, 0);
+}
 ```
 
 头文件：
@@ -76,11 +81,13 @@ void ledc_pwm_set_duty(uint32_t duty)
 
 void ledc_pwm_init(void);
 void ledc_pwm_set_duty(uint32_t duty);
+void ledc_pwm_stop(void);
 ```
 
-lvgl ui代码：
+## lvgl ui 代码：
 
 ```c
+// file: page_pwm.c
 #include "page_pwm.h"
 
 #include "color.h"
@@ -91,10 +98,37 @@ static void slider_event_cb(lv_event_t *e)
     lv_obj_t *slider = lv_event_get_target(e);
     int percent = lv_slider_get_value(slider);
     lv_obj_t *slider_label = lv_obj_get_child_by_type(slider, 0, &lv_label_class);
+
+    lv_obj_t *btn = lv_obj_get_child_by_type(lv_obj_get_parent(slider), 0, &lv_button_class);
+    lv_obj_set_checked(btn, true);
+
     // 换算并设置LEDC占空比
     uint32_t duty = (4095 * percent) / 100;
     ledc_pwm_set_duty(duty);
     lv_label_set_text_fmt(slider_label, "%d", percent);
+}
+
+// 事件回调函数
+static void btn_event_cb(lv_event_t *e)
+{
+    lv_obj_t *btn = lv_event_get_target(e);
+    lv_obj_t *label = lv_event_get_user_data(e);  // 从用户数据中获取标签指针
+
+    if (lv_obj_has_state(btn, LV_STATE_CHECKED))
+    {
+        lv_label_set_text(label, "Stop");
+        lv_obj_t *slider = lv_obj_get_child_by_type(lv_obj_get_parent(btn), 0, &lv_slider_class);
+
+        int percent = lv_slider_get_value(slider);
+        // 换算并设置LEDC占空比
+        uint32_t duty = (4095 * percent) / 100;
+        ledc_pwm_set_duty(duty);
+    }
+    else
+    {
+        lv_label_set_text(label, "Start");
+        ledc_pwm_stop();
+    }
 }
 
 void build_page_pwm(lv_obj_t *page, lv_group_t *group)
@@ -109,6 +143,8 @@ void build_page_pwm(lv_obj_t *page, lv_group_t *group)
     lv_obj_set_style_pad_ver(cont, 8, LV_STATE_DEFAULT);
     lv_obj_set_style_pad_hor(cont, 8, LV_STATE_DEFAULT);
     lv_obj_set_flex_flow(cont, LV_FLEX_COLUMN);
+
+    lv_obj_set_style_pad_row(cont, 16, 0);
     lv_obj_set_flex_align(cont, LV_FLEX_ALIGN_START, LV_FLEX_ALIGN_CENTER, LV_FLEX_ALIGN_CENTER);
 
     lv_obj_t *slider = lv_slider_create(cont);
@@ -118,14 +154,25 @@ void build_page_pwm(lv_obj_t *page, lv_group_t *group)
     lv_obj_add_event_cb(slider, slider_event_cb, LV_EVENT_VALUE_CHANGED, NULL);
 
     lv_obj_t *slider_label = lv_label_create(slider);
-
     lv_obj_set_style_text_color(slider_label, lv_color_white(), 0);
     lv_obj_set_align(slider_label, LV_ALIGN_CENTER);
     lv_label_set_text_fmt(slider_label, "%ld", lv_slider_get_value(slider));
 
+    lv_obj_t *btn = lv_button_create(cont);
+    lv_obj_set_checkable(btn, true);
+    lv_obj_t *btn_label = lv_label_create(btn);
+    lv_label_set_text(btn_label, "Start");
+
+    lv_obj_add_event_cb(btn, btn_event_cb, LV_EVENT_VALUE_CHANGED, (void *)btn_label);
+
     /* 将控件加入组 */
     lv_group_add_obj(group, slider);
+    lv_group_add_obj(group, btn);
 }
 ```
 
-![ledc_pwm_lvgl](/images/posts/ledc_pwm_lvgl.jpg)
+这里我只是贴出来 `ledc` 和 `PWM ui` 相关的代码，完整的请访问我的 `github` 仓库 [https://github.com/zhang-shanfeng/lvgl_learn](https://github.com/zhang-shanfeng/lvgl_learn)，注意要切换到 `study/single-screen-containers` 分支。
+
+参考文档：
+
+- https://docs.espressif.com/projects/esp-idf/zh_CN/v5.5.6/esp32s3/api-reference/peripherals/ledc.html
