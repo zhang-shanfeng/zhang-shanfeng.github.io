@@ -2,9 +2,14 @@ baseURL: https://zhang-shanfeng.github.io
 defaultContentLanguage: zh
 locale: "zh-Hans"
 paginate: 10
+
 title: 杉峰博客
 theme: dream #PaperMod
 
+pagination:
+  disableAliases: false
+  pagerSize: 12
+  path: page
 
 enableRobotsTXT: true
 hasCJKLanguage: true

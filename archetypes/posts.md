@@ -6,7 +6,7 @@ lastmod: '{{ .Date }}'
 
 categories: ['frontend', 'electronics', 'notes', 'sharing']
 tags: []
-
+slug: "i-me-my-mine"
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
