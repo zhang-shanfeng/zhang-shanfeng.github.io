@@ -49,4 +49,5 @@ html.dark #dream-global-bg {
             color: #e74c3c;
         }
     }
+    max-width: 744px !important;
 }

@@ -11,8 +11,7 @@ cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: []
+math: false
 ---
 
 摘要
