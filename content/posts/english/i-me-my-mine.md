@@ -129,4 +129,4 @@ cover: "/images/posts/pexels-martinleitgebphotos-39407843.jpg"
 
 比背规则更管用的办法：用这四个词各写一句自己的句子，比如你的猫、你的书、你的朋友。写出来的那一遍，才是真正记住的那一遍。
 
-文章配图来源：https://www.pexels.com/zh-cn/photo/39407843/
+文章封面配图来源：https://www.pexels.com/zh-cn/photo/39407843/
