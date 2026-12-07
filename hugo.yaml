@@ -1,7 +1,6 @@
 baseURL: https://zhang-shanfeng.github.io
 defaultContentLanguage: zh
 locale: "zh-Hans"
-paginate: 10
 
 title: 杉峰博客
 theme: dream #PaperMod
@@ -24,7 +23,7 @@ params:
 
   # images: "img/global-background.jpg"
   author: "Zhang ShanFeng"
-  description: "这里记录我在电子技术、编程开发方面的学习与实践，以及日常的笔记和一点胡思乱想。"
+  description: "杉峰博客：记录电子技术、嵌入式开发（ESP32/FPGA）、ANSYS Maxwell 电磁仿真及 Rust/Kotlin 编程的学习与实践。"
   avatar: "img/personal/avatar.png"
   headerTitle: "杉峰博客"
   motto: "电子技术、阅读，和一些胡思乱想"
