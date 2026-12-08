@@ -3,16 +3,11 @@ title: 'Quartus II 13.0 创建一个项目'
 date: '2026-10-24T21:29:25+08:00'
 draft: true
 lastmod: '2026-10-24T21:29:25+08:00'
-
-categories: ['electronics']
-tags: []
-
+categories: ['嵌入式']
+tags: ['Quartus II 13.0', '项目创建']
 cover: "/images/posts/cover.jpg"
-
 showtoc: true
 comments: true
-
-keywords: []
 ---
 
 记录用 Quartus II 13.0 创建一个项目的过程。

@@ -3,16 +3,11 @@ title: 'St7789 方向控制笔记'
 date: '2026-09-14T00:24:48+08:00'
 draft: false
 lastmod: '2026-09-14T00:24:48+08:00'
-
-categories: ['electronics']
-tags: [ST7789]
-
+categories: ['嵌入式']
+tags: [ST7789, '方向控制']
 cover: "/images/posts/cover.jpg"
-
 showtoc: true
 comments: true
-
-keywords: [ST7789, '方向控制']
 ---
 
 ST7789 是一款通用控制器，设计上支持最大 240×320 的 GRAM。但面板厂商可以：

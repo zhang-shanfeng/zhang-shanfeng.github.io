@@ -4,15 +4,13 @@ date: '2026-09-11T16:19:15+08:00'
 draft: false
 lastmod: '2026-09-11T16:19:15+08:00'
 
-categories: ['notes',]
+categories: ['Rust']
 tags: ['Rust', 'Closure', 'Trait']
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ['Rust', 'Closure', 'Trait']
 ---
 
 

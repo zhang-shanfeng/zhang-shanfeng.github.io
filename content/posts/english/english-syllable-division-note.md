@@ -4,7 +4,7 @@ date: '2026-08-15T23:49:22+08:00'
 draft: false
 lastmod: '2026-08-15T23:49:22+08:00'
 
-categories: ['sharing']
+categories: ['英语学习']
 tags: ['English']
 
 cover: "/images/posts/pexels-rk-photography-30313903.jpg"

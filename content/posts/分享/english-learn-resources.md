@@ -4,15 +4,13 @@ date: '2026-09-28T12:20:32+08:00'
 draft: false
 lastmod: '2026-09-28T12:20:32+08:00'
 
-categories: ['sharing']
-tags: ['English']
+categories: ['分享']
+tags: ['English', '学习网站', '英语学习资源']
 
 cover: "/images/posts/pexels-rk-photography-30313903.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ['English', '学习资源', '音标发音', '单词发音']
 ---
 
 分享一些自己收藏的英语学习资源：

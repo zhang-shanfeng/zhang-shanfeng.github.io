@@ -1,11 +1,9 @@
 ---
 title: 'AT32 GPIO 相关笔记'
 draft: true
-
-categories: [Electronics]
-tags: []
+categories: [嵌入式]
+tags: ['AT32', 'GPIO']
 cover: "/images/posts/cover.jpg"
-keywords: ['AT32', 'GPIO']
 ---
 
 记录 AT32 的**GPIO**相关笔记，如：相关函数、常用的寄存器操作、IO 翻转状态等。

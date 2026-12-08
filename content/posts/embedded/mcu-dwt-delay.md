@@ -3,16 +3,11 @@ title: 'AT32 单片机 DWT us 延时代码分享'
 date: '2026-09-12T10:00:51+08:00'
 draft: false
 lastmod: '2026-09-12T10:00:51+08:00'
-
-categories: ['electronics']
+categories: ['嵌入式']
 tags: [AT32, DWT, us]
-
 cover: "/images/posts/cover.jpg"
-
 showtoc: true
 comments: true
-
-keywords: []
 ---
 
 在这里分享自己的一份使用 DWT (Data Watchpoint and Trace) 计数器实现的 us 延时，该函数使用 DWT 的 CYCCNT 计数器来实现微秒级延时。

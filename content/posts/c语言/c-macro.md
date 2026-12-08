@@ -4,15 +4,13 @@ date: '2026-10-02T20:57:36+08:00'
 draft: false
 lastmod: '2026-10-02T20:57:36+08:00'
 
-categories: ['electronics']
-tags: []
+categories: ['C语言']
+tags: ['C语言', '宏']
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ['C语言','宏定义','条件宏']
 ---
 
 记录以下 C 语言的宏定义、条件判断、推荐写法等。

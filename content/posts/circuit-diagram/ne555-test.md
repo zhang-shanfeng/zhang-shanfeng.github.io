@@ -4,7 +4,7 @@ date: '2026-09-30T11:24:56+08:00'
 draft: true
 lastmod: '2026-09-30T11:24:56+08:00'
 
-categories: ['electronics']
+categories: ['电路设计']
 tags: ['NE555']
 
 cover: "/images/posts/cover.jpg"

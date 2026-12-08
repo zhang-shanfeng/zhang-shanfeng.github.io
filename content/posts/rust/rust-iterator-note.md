@@ -4,15 +4,13 @@ date: '2026-09-10T14:20:04+08:00'
 draft: false
 lastmod: '2026-09-10T14:20:04+08:00'
 
-categories: ['notes']
+categories: ['Rust']
 tags: ['Rust', 'Iterator']
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ['Rust', 'Iterator']
 ---
 
 在学习 Rust 的过程中，`Iterator` 是一个很容易遇到的东西。

@@ -4,7 +4,7 @@ date: '2026-11-19T00:38:24+08:00'
 draft: false
 lastmod: '2026-11-19T00:38:24+08:00'
 
-categories: ['electronics']
+categories: ['电路设计']
 tags: ['INA226', '电路分享']
 
 cover: "/images/posts/pexels-kyrylo-velchev-2164760595-40339146.jpg"

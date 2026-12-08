@@ -4,15 +4,13 @@ date: '2026-09-05T21:00:47+08:00'
 draft: false
 lastmod: '2026-09-05T21:00:47+08:00'
 
-categories: ['notes',]
-tags: ['SQLite']
+categories: ['数据库']
+tags: ['SQLite','Windows','数据库']
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ['Windows', 'SQLite', '数据库']
 ---
 
 记录一下在 Windows 下安装搭建 SQLite 的学习环境，包括下载安装、使用 GUI 管理数据库和基础的使用练习。

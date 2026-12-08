@@ -3,7 +3,7 @@ title: '分享我常用的各类网站'
 date: '2026-11-08'
 draft: false
 
-categories: ['notes']
+categories: ['分享']
 tags: ['pexels', '网站分享', '英语学习']
 
 cover: "/images/posts/pexels-magda-ehlers-pexels-1279813.jpg"

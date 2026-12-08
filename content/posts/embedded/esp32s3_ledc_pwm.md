@@ -4,15 +4,13 @@ date: '2026-12-04T14:14:35+08:00'
 draft: false
 lastmod: '2026-12-04T14:14:35+08:00'
 
-categories: ['electronics']
+categories: ['嵌入式']
 tags: ["ESP32", "PWM"]
 
 cover: "/images/posts/esp32s3_ledc_pwm.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ["ESP32", "PWM"]
 ---
 
 分享一个经过自己测试的 `ESP32S3` 的 `LEDC PWM` 实验代码。

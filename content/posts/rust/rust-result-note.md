@@ -4,15 +4,13 @@ date: '2026-09-10T09:53:54+08:00'
 draft: false
 lastmod: '2026-09-10T09:53:54+08:00'
 
-categories: ['notes']
+categories: ['Rust']
 tags: [Rust, Result]
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: [Rust, Result, main]
 ---
 
 在学习 Rust 的过程中，经常会看到这样的代码：

@@ -4,15 +4,13 @@ date: '2026-10-02'
 draft: false
 lastmod: '2026-10-02'
 
-categories: ['electronics']
-tags: ['C语言']
+categories: ['C语言']
+tags: ['C语言', 'volatile']
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: ['volatile', 'C语言']
 ---
 
 聊聊 C 语言里的 volatile：到底什么时候该用，什么时候是瞎用

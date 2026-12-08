@@ -3,16 +3,11 @@ title: '我的 LVGL 知识掌握列表'
 date: '2026-10-24T20:21:02+08:00'
 draft: true
 lastmod: '2026-10-24T20:21:02+08:00'
-
-categories: ['electronics']
+categories: ['嵌入式']
 tags: [LVGL]
-
 cover: "/images/posts/cover.jpg"
-
 showtoc: true
 comments: true
-
-keywords: []
 ---
 
 这是我的 LVGL 知识掌握任务列表。

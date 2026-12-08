@@ -4,15 +4,13 @@ date: '2026-09-06T10:44:26+08:00'
 draft: false
 lastmod: '2026-09-06T10:44:26+08:00'
 
-categories: ['notes']
-tags: [Litecli]
+categories: ['数据库']
+tags: [Litecli,乱码]
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: [Litecli, 乱码]
 ---
 
 `Litecli` 是一款用于 `SQLite` 数据库的命令行客户端，具有自动补全和语法高亮功能。

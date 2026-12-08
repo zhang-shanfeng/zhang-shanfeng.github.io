@@ -4,15 +4,13 @@ date: '2026-09-06T13:22:47+08:00'
 draft: true
 lastmod: '2026-09-06T13:22:47+08:00'
 
-categories: ['notes']
-tags: ['SQL', 'SQLite']
+categories: ['数据库']
+tags: ['SQL', 'SQLite', '外键']
 
 cover: "/images/posts/cover.jpg"
 
 showtoc: true
 comments: true
-
-keywords: []
 ---
 
 外键（`Foreign Key`） 是关系数据库中用于建立表与表之间关联的字段，它引用另一张表的主键或唯一键。

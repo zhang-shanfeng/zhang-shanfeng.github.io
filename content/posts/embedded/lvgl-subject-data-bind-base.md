@@ -3,17 +3,11 @@ title: 'Lvgl 主题与数据绑定简单示例_使用 lv_xx_bind_xx()绑定主�
 date: '2026-10-24T15:42:22+08:00'
 draft: false
 lastmod: '2026-10-24T15:42:22+08:00'
-
-categories: ['electronics']
-tags: ['LVGL', 'Subject', 'Bind']
-
+categories: ['嵌入式']
+tags: ['LVGL', '数据绑定', 'Subject', '主题', '订阅者', 'Slider', 'Label']
 cover: "/images/posts/lvgl-subject-data-bind-base.png"
-
-
 showtoc: true
 comments: true
-
-keywords: ['LVGL', '数据绑定', 'Subject', '主题', '订阅者', 'Slider', 'Label']
 ---
 
 介绍 `LVGL` 中**主题**与**数据绑定**相关的基础知识。

@@ -4,7 +4,7 @@ date: '2026-11-12T19:45:44+08:00'
 draft: false
 lastmod: '2026-11-12T19:45:44+08:00'
 
-categories: ['sharing']
+categories: ['分享']
 tags: [写文档, 思考能力]
 
 cover: "/images/posts/pexels-element5-1370295.jpg"

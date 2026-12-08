@@ -2,17 +2,11 @@
 title: 'Git Rebase 交互式合并提交完全指南：从 squash 到 fixup'
 date: '2026-11-08'
 draft: false
-
-categories: ['notes']
-tags: ['git', 'rebase']
-
+categories: ['Git']
+tags: ['git', 'rebase', 'squash', 'fixup']
 cover: "/images/posts/pexels-kassiamelox-39970432.jpg"
-
-
 showtoc: true
 comments: true
-
-keywords: ['git', 'rebase', 'squash', 'fixup']
 ---
 
 介绍 `git` 中 **Rebase** 合并提交命令的使用，以及交互式提交 `-i`怎么用。

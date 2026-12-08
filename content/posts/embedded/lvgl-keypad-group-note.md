@@ -4,7 +4,7 @@ date: '2026-11-05'
 draft: false
 lastmod: '2026-11-05'
 
-categories: ['electronics']
+categories: ['嵌入式']
 tags: ['LVGL', 'Group', 'Keypad']
 
 cover: "/images/posts/lvgl_keypad_spinbox_group_01.png"
@@ -12,8 +12,6 @@ cover: "/images/posts/lvgl_keypad_spinbox_group_01.png"
 
 showtoc: true
 comments: true
-
-keywords: ['LVGL', 'Group', 'Keypad']
 ---
 
 介绍 `LVGL` 中**keypad**输入设备与**Group**相关的基础知识。
