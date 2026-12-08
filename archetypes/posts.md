@@ -8,7 +8,7 @@ categories: ['frontend', 'electronics', 'notes', 'sharing']
 tags: []
 slug: "i-me-my-mine"
 cover: "/images/posts/cover.jpg"
-
+nolastmod: true
 showtoc: true
 comments: true
 math: false
