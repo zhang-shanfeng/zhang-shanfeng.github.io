@@ -58,8 +58,8 @@ params:
       target: "_blank"
       icon: "logo-github"
       title: Github
-  reorderNavItems: ["about", "github", "search", "rss", "posts", "categories", "tags"]
-  collapseNavItems: ["posts", "categories", "tags"]
+  reorderNavItems: ["categories", "about", "github", "search", "rss", "posts", "tags"]
+  collapseNavItems: ["posts", "tags"]
   noDefaultSummaryCover: true
   showTableOfContents: true
   showSummaryCoverInPost: true
