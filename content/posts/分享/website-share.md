@@ -41,3 +41,7 @@ https://design.penpot.app
 - [英语音标输入器](https://gltjk.com/program/ipainput/)：支持点击或输入 IPA 音标并自动发音，方便练习拼读音标和复制符号
 - [BBC 音标教程](https://www.bbc.co.uk/learningenglish/chinese/pronunciation)
 - [探索英语发音](https://dictionary.cambridge.org/us/pronunciation/) 剑桥词典的英语发音页面，提供数千个单词的英式和美式发音，包含真人朗读音频、音标转写和发音视频，可点击图标听发音并学习单词在句子中的读法。
+
+## 嵌入式开发
+
+- [Lopaka](https://lopaka.app/)：这是一个各种嵌入式显示器的 GUI 设计工具包。
